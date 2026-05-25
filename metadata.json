@@ -1,0 +1,6 @@
+{
+  "name": "Scripts & Apps Hub",
+  "description": "A high-performance script-sharing and app publishing platform with integrated server-side Gemini AI script generation and code safety checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
